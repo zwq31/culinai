@@ -1,0 +1,61 @@
+nohup: ignoring input
+INFO:     Will watch for changes in these directories: ['/mnt/culinai/backend']
+INFO:     Uvicorn running on http://0.0.0.0:5000 (Press CTRL+C to quit)
+INFO:     Started reloader process [424077] using StatReload
+INFO:     Started server process [424197]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     117.147.101.27:8693 - "GET / HTTP/1.1" 200 OK
+INFO:     117.147.101.27:8693 - "GET /assets/index-DT7mZVXo.js HTTP/1.1" 200 OK
+INFO:     117.147.101.27:8699 - "GET /assets/index-CQDUuim_.css HTTP/1.1" 200 OK
+INFO:     117.147.101.27:8699 - "GET /api/chat/threads HTTP/1.1" 200 OK
+INFO:     117.147.101.27:8693 - "GET /favicon.svg HTTP/1.1" 200 OK
+INFO:     117.147.101.27:8699 - "POST /api/chat/stream HTTP/1.1" 200 OK
+2026-04-26 10:13:56,240 - INFO - personal_chief - [用户]----text: 你好, image: , thread_id: a3a9c4f0-6e90-4e9e-86d6-f78106f6ac2d
+2026-04-26 10:14:00,077 - INFO - httpx - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:     117.147.101.27:8508 - "GET / HTTP/1.1" 200 OK
+INFO:     117.147.101.27:8510 - "GET /assets/index-CQDUuim_.css HTTP/1.1" 200 OK
+INFO:     117.147.101.27:8509 - "GET /assets/index-DT7mZVXo.js HTTP/1.1" 200 OK
+INFO:     117.147.101.27:8509 - "GET /favicon.svg HTTP/1.1" 200 OK
+INFO:     117.147.101.27:8510 - "GET /api/chat/threads HTTP/1.1" 200 OK
+2026-04-26 10:43:06,919 - INFO - personal_chief - 查询历史消息----thread_id: but7ei51yv9
+INFO:     117.147.101.27:8522 - "GET /api/chat/messages?thread_id=but7ei51yv9 HTTP/1.1" 200 OK
+2026-04-26 10:43:07,940 - INFO - personal_chief - 查询历史消息----thread_id: a3a9c4f0-6e90-4e9e-86d6-f78106f6ac2d
+INFO:     117.147.101.27:8522 - "GET /api/chat/messages?thread_id=a3a9c4f0-6e90-4e9e-86d6-f78106f6ac2d HTTP/1.1" 200 OK
+INFO:     117.147.101.27:8626 - "POST /api/chat/stream HTTP/1.1" 200 OK
+2026-04-26 10:45:01,160 - INFO - personal_chief - [用户]----text: 嗨嗨，白萝卜怎么做, image: , thread_id: s7fz4vaqy7
+2026-04-26 10:45:03,590 - INFO - httpx - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 10:45:11,239 - INFO - httpx - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:     117.136.111.132:7526 - "GET / HTTP/1.1" 200 OK
+INFO:     117.136.111.132:7527 - "GET /assets/index-CQDUuim_.css HTTP/1.1" 200 OK
+INFO:     117.136.111.132:7528 - "GET /assets/index-DT7mZVXo.js HTTP/1.1" 200 OK
+INFO:     117.136.111.132:7527 - "GET /api/chat/threads HTTP/1.1" 200 OK
+INFO:     117.136.111.132:7528 - "GET /favicon.svg HTTP/1.1" 200 OK
+INFO:     117.136.111.132:7529 - "POST /api/chat/stream HTTP/1.1" 200 OK
+2026-04-26 10:46:10,060 - INFO - personal_chief - [用户]----text: 鸡蛋怎么做, image: , thread_id: a3a9c4f0-6e90-4e9e-86d6-f78106f6ac2d
+2026-04-26 10:46:13,140 - INFO - httpx - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 10:46:23,023 - INFO - httpx - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:     117.147.101.27:8612 - "GET / HTTP/1.1" 200 OK
+INFO:     117.147.100.199:13693 - "GET / HTTP/1.1" 200 OK
+INFO:     117.147.100.199:13694 - "GET /assets/index-CQDUuim_.css HTTP/1.1" 304 Not Modified
+INFO:     117.147.100.199:13695 - "GET /assets/index-DT7mZVXo.js HTTP/1.1" 304 Not Modified
+INFO:     117.147.100.199:13695 - "GET /favicon.svg HTTP/1.1" 304 Not Modified
+INFO:     117.147.100.199:13694 - "GET /api/chat/threads HTTP/1.1" 200 OK
+2026-04-26 10:47:11,439 - INFO - personal_chief - 查询历史消息----thread_id: a3a9c4f0-6e90-4e9e-86d6-f78106f6ac2d
+INFO:     117.147.100.199:13694 - "GET /api/chat/messages?thread_id=a3a9c4f0-6e90-4e9e-86d6-f78106f6ac2d HTTP/1.1" 200 OK
+2026-04-26 10:47:16,584 - INFO - personal_chief - 查询历史消息----thread_id: s7fz4vaqy7
+INFO:     117.147.100.199:13732 - "GET /api/chat/messages?thread_id=s7fz4vaqy7 HTTP/1.1" 200 OK
+2026-04-26 10:47:22,918 - INFO - personal_chief - 查询历史消息----thread_id: s7fz4vaqy7
+INFO:     117.136.111.132:7530 - "GET /api/chat/messages?thread_id=s7fz4vaqy7 HTTP/1.1" 200 OK
+2026-04-26 10:47:40,342 - INFO - personal_chief - 查询历史消息----thread_id: buyhlsqcch7
+INFO:     117.147.100.199:13768 - "GET /api/chat/messages?thread_id=buyhlsqcch7 HTTP/1.1" 200 OK
+2026-04-26 10:47:41,299 - INFO - personal_chief - 查询历史消息----thread_id: buyhlsqcch7
+INFO:     117.136.111.132:7531 - "GET /api/chat/messages?thread_id=buyhlsqcch7 HTTP/1.1" 200 OK
+INFO:     117.136.111.132:7532 - "GET /api/chat/threads HTTP/1.1" 200 OK
+2026-04-26 10:47:54,489 - INFO - personal_chief - 查询历史消息----thread_id: s7fz4vaqy7
+INFO:     117.147.100.199:13795 - "GET /api/chat/messages?thread_id=s7fz4vaqy7 HTTP/1.1" 200 OK
+INFO:     117.136.111.132:7534 - "GET /api/chat/threads HTTP/1.1" 200 OK
+2026-04-26 10:48:00,398 - INFO - personal_chief - 查询历史消息----thread_id: buyhlsqcch7
+INFO:     117.136.111.132:7534 - "GET /api/chat/messages?thread_id=buyhlsqcch7 HTTP/1.1" 200 OK
+2026-04-26 10:48:13,219 - INFO - personal_chief - 查询历史消息----thread_id: but7ei51yv9
+INFO:     117.136.111.132:8248 - "GET /api/chat/messages?thread_id=but7ei51yv9 HTTP/1.1" 200 OK
